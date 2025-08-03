@@ -83,7 +83,7 @@ Boolean 변수 | is접두사 (isActive)
 - PR 제목<br>
    - 포지션의 첫글자는 대문자로 작성합니다.<br>
 `[포지션] #PR넘버 / 커밋타입: 커밋메세지`<br>
-( 예시: [Client/Server] #88 / Fix: 기본 CRUD 기능 작성 )
+( 예시: [Client] #88 / Fix: 기본 CRUD 기능 작성 )
 
 추후 정리 예정 항목
 
