@@ -25,7 +25,7 @@
 
 > 커밋 메시지는 현재까지의 수정사항을 **한눈에 파악 가능하게** 작성합니다.  
 > 예시:  
-> `feat: 기본 CRUD 기능 작성(#3)`
+> `feat: 기본 CRUD 기능 작성`
 
 ### Commit Type
 
@@ -80,10 +80,11 @@ Boolean 변수 | is접두사 (isActive)
 ---
 
 ## PR 컨벤션
-- PR 제목
+- PR 제목<br>
 `[포지션] #PR넘버 / 커밋타입: 커밋메세지`
+   - 포지션의 첫글자는 대문자로 작성합니다.
    
-( 예시: [Client/server] #count / edit: Readme )
+( 예시: [Client/Server] #88 / Fix: 기본 CRUD 기능 작성 )
 
 추후 정리 예정 항목
 
