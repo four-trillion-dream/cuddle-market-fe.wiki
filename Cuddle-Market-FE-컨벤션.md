@@ -79,7 +79,13 @@ Boolean 변수 | is접두사 (isActive)
 
 ---
 
-## 추후 정리 예정 항목
+## PR 컨벤션
+- PR 제목
+`[포지션] #PR넘버 / 커밋타입: 커밋메세지`
+   
+( 예시: [Client/server] #count / edit: Readme )
+
+추후 정리 예정 항목
 
 - PR 제목 및 본문 템플릿
 - 이슈 템플릿 (Bug / Feature / Refactor 등)
